@@ -1,6 +1,6 @@
 ## **Caracterizar a nuestro cliente objetivo (segmento de mercado)**
 
-### _Género, edad, estatus socioeconómico._
+### _Género, edad, estatus socioeconómico_
 
 *  Hombre, Mujer, otros.
 * Intervalo de edad : 16-60 años
