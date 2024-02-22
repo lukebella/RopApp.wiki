@@ -13,7 +13,7 @@ La forma óptima y directa para fidelizar a los usuarios es creando un sistema d
 
 ## Análisis de la competencia
 
-### Wearing:
+### _Wearing_
 * Buena interfaz 
 * Varias opciones para añadir prendas
 * IA para detectar prendas y borrar el fondo de las fotos
@@ -28,7 +28,7 @@ La forma óptima y directa para fidelizar a los usuarios es creando un sistema d
 <img src="https://github.com/lukebella/RopApp/assets/71821877/3f9e3960-dc3a-4435-9eef-0c20ac06d2dc" width="200" />
 <img src="https://github.com/lukebella/RopApp/assets/71821877/2d2dc81b-5bec-42b2-8bff-67f29f2f594e" width="200" />
 
-### Acloset:
+### _Acloset_
 * Interfaz minimalista
 * Venta de artículos de segunda mano
 * IA para detectar prendas y borrar el fondo de las fotos
@@ -43,7 +43,7 @@ La forma óptima y directa para fidelizar a los usuarios es creando un sistema d
 <img src="https://github.com/lukebella/RopApp/assets/71821877/1dc2cedb-d47a-4fd9-83af-84fae80276c7" width="200" />
 <img src="https://github.com/lukebella/RopApp/assets/71821877/53e57552-43c7-4d15-8147-564be484224c" width="200" />
 
-### GetWardobe: 
+### _GetWardobe_
 * Interfaz básica
 * Diferenciación sobre los colores, categorías, temporada y marca
 * Combinaciones y categorías a partir de una prenda  
@@ -57,7 +57,7 @@ La forma óptima y directa para fidelizar a los usuarios es creando un sistema d
 <img src="https://github.com/lukebella/RopApp/assets/71821877/f2db9238-3d67-4eec-a166-f1e082e99d7c" width="200" />
 <img src="https://github.com/lukebella/RopApp/assets/71821877/58641492-ce98-483d-9cf1-78dd91ceee7e" width="200" />
  
-### OpenWardrobe:
+### _OpenWardrobe_
 * Interfaz sobria
 * Artículos y vídeos para aprender a combinar prendas
 * Servicio premium para artículos y vídeos más profesionales
