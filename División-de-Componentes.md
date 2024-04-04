@@ -1,0 +1,51 @@
+## ¿Qué se pretende implementar como una actividad?
+
+Las actividades serán las siguientes:
+
+* Login
+* Crear Cuenta
+* Barra de Navegación
+* Añadir Prenda
+* Crear Conjunto
+* Elegir Prenda 
+* Organizar Conjunto
+* Compartir Conjunto
+
+## ¿Qué se va a implementar como un servicio?
+
+Los servicios que se implementarán seran los siguientes:
+
+* Servicio de Login: Este servicio se comunicará con API externas como Google o Facebook para iniciar sesión en la aplicación , así como en caso de elegir iniciar sesión con la cuenta de la App, este servicio se comunicará con la base de datos de usuarios de la aplicación para realizar este proceso de forma interna.
+
+* Servicio de Cuenta de Usuario: Permitirá añadir cuentas y modificar datos de las mismas.
+
+* Servicio de Recomendación: Este servicio se comunicará con API externas y se realizará en segundo plano para ofrecer al usuario recomendaciones de conjuntos, ya sea de forma automática cuando se accede a la página principal de la aplicación o bajo demanda cuando el usuario proporcione inputs para ajustar parametros de la recomendación en base a lo que al usuario le apetezca usar en ese momento.
+
+* Servicio de Armario: Servicio en segundo plano que se comunicará con la base de datos de prendas del usuario para proporcionar acceso a tales datos en la funcionalidad de Armario, Crear Prenda..
+
+* Servicio de Identificación de Prendas: Servicio invocado al registrar una prenda con la cámara en el que la prenda será identificada mediante una API externa.
+
+* Servicio de Registro de Prendas: Servicio que se comunicará con API externa para la edición de fotos adquiridas desde el dispositivo con el fin de darles el formato adecuado para utilizarlas en otras funcionalidades tales como Armario o Crear Conjunto.
+
+* Servicio de Notificaciones: Servicio en segundo plano que enviará recordatorios o avisos al usuario.
+
+* Servicio de Compartir en Redes: Servicio que permite compartir un conjunto en redes sociales.
+
+## ¿Qué se va a implementar con fragments? 
+
+Los fragments serán los siguientes:
+
+* Home
+* Armario
+* Calendario
+* Perfil de Usuario
+* Contenido de Armario
+* Contenido de Perfil de Usuario
+* Contenido de Elegir Prenda
+* Contenido de Organizar Conjunto
+
+## ¿Quién lanza a quién y quién hace uso de los fragments o los servicios? 
+
+Las actividades lanzan los fragments y los servicios asociados que se ejecuten en primer plano como el de Login o el de Compartir en Redes Sociales.
+
+Los servicios en segundo plano se activarán de forma automática al iniciar la aplicación.
