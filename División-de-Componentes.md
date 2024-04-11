@@ -23,9 +23,11 @@ Los servicios que se implementarán seran los siguientes:
 
 * Servicio de Armario: Servicio en segundo plano que se comunicará con la base de datos de prendas del usuario para proporcionar acceso a tales datos en la funcionalidad de Armario, Crear Prenda..
 
-* Servicio de Identificación de Prendas: Servicio invocado al registrar una prenda con la cámara en el que la prenda será identificada mediante una API externa.
+* Servicio de Identificación de Prendas: Servicio invocado al registrar una prenda con la cámara en el que la prenda será identificada mediante una API externa y se suba la foto a la base de datos.
 
 * Servicio de Registro de Prendas: Servicio que se comunicará con API externa para la edición de fotos adquiridas desde el dispositivo con el fin de darles el formato adecuado para utilizarlas en otras funcionalidades tales como Armario o Crear Conjunto.
+
+* Servicio de Geolocalización y Tiempo: Servicio que permite localizar la ubicación del dispositivo y mostrarle al usuario el pronóstico del tiempo de los próximos días.
 
 * Servicio de Notificaciones: Servicio en segundo plano que enviará recordatorios o avisos al usuario.
 
