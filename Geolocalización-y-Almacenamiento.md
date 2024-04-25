@@ -8,7 +8,7 @@ Con el objetivo de poder recomendarle conjuntos en base a estos parámetros.
 
 Utilizamos dos tipos de almacenamiento:
 
-* **En local**, lo utilizamos para las fotos que puede realizar el usuario desde dentro de la aplicación. 
+* **En local**, lo utilizamos para las fotos que puede realizar el usuario con la cámara desde dentro de la aplicación. 
 
 > Concretamente las guardamos en la carpeta de acceso exclusivo de nuestra app, desde el almacenamiento externo.
 
