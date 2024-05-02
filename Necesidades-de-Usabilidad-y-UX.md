@@ -20,4 +20,4 @@
 
 En nuestro caso, creemos que las formas predilectas para usar la app serán la 2 y la 4.
 
-![ET-2860306661](https://github.com/lukebella/RopApp/assets/71821877/94117a9b-2d44-454b-91b6-ab16f45ea15b)
+<img src="https://github.com/lukebella/RopApp/assets/71821877/94117a9b-2d44-454b-91b6-ab16f45ea15b" width="800" />
