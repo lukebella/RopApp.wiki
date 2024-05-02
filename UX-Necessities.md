@@ -1,4 +1,3 @@
-## Actualizaciones de UX:
 Añadir Prenda:
 - Botones de Categorías, Estilo y Detalles que cobran toda la fila (actualizado);
 - Cambio de grafica de botones de Camara y Galeria (actualizado);
