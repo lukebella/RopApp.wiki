@@ -19,7 +19,7 @@ Los servicios que se implementarán seran los siguientes:
 
 * Servicio de Cuenta de Usuario: Permitirá añadir cuentas y modificar datos de las mismas.
 
-* Servicio de Recomendación: Este servicio se comunicará con API externas y se realizará en segundo plano para ofrecer al usuario recomendaciones de conjuntos, ya sea de forma automática cuando se accede a la página principal de la aplicación o bajo demanda cuando el usuario proporcione inputs para ajustar parametros de la recomendación en base a lo que al usuario le apetezca usar en ese momento.
+* Servicio de Recomendación: Este servicio se comunicará con API externas y se realizará en segundo plano para ofrecer al usuario recomendaciones de conjuntos, ya sea de forma automática cuando se accede a la página principal de la aplicación o bajo demanda cuando el usuario proporcione inputs para ajustar parametros de la recomendación en base a lo que al usuario le apetezca usar en ese momento. <br><br>En particular, la recomendación toma en consideración la fecha actual para computar la estación correspondiente y filtrar las prendas en el armario del usuario. Después el algoritmo toma una prenda por cada categoria (*Top, Bottom, Shoe y Accessories*) en manera aleatoria y pone las cuatro imágenes en la pantalla de Home. Si no se dispusiera de una o más de estos tipos de prendas, la recomendación por aquella categoria quedará vacía.
 
 * Servicio de Armario: Servicio en segundo plano que se comunicará con la base de datos de prendas del usuario para proporcionar acceso a tales datos en la funcionalidad de Armario, Crear Prenda..
 
