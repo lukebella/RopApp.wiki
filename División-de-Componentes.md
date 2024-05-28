@@ -4,12 +4,18 @@ Las actividades serán las siguientes:
 
 * Login
 * Crear Cuenta
-* Barra de Navegación
+* Completar Datos
+* Página Principal
 * Añadir Prenda
+* Añadir Caregorías
+* Añadir Estilos
+* Añadir Detalles
 * Crear Conjunto
 * Elegir Prenda 
-* Organizar Conjunto
 * Compartir Conjunto
+* Editar Perfil
+* Editar Contraseña
+* Estadísticas del usuario
 
 ## ¿Qué se va a implementar como un servicio?
 
@@ -42,9 +48,7 @@ Los fragments serán los siguientes:
 * Calendario
 * Perfil de Usuario
 * Contenido de Armario
-* Contenido de Perfil de Usuario
 * Contenido de Elegir Prenda
-* Contenido de Organizar Conjunto
 
 ## ¿Quién lanza a quién y quién hace uso de los fragments o los servicios? 
 
