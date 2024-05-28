@@ -41,7 +41,7 @@ Los servicios que se implementarán seran los siguientes:
 
 ## ¿Qué se va a implementar con fragments? 
 
-Los fragments serán los siguientes:
+Los fragmentos serán los siguientes:
 
 * Home
 * Armario
@@ -60,7 +60,7 @@ Los servicios en segundo plano se activarán de forma automática al iniciar la 
 
 ## Necesidades de tareas en segundo plano 
 
-En nuestra aplicación utilizamos las siguientes corrutinas:
+En nuestra aplicación utilizaremos las siguientes corrutinas:
 
 * Escritura y lectura de las fotos en el almacenamiento interno del teléfono
 * Recuperación de los datos y las fotos de las prendas creadas por cada usuario.
