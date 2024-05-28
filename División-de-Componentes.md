@@ -54,7 +54,7 @@ Los fragmentos serán los siguientes:
 
 Las actividades lanzan los fragments y los servicios asociados que se ejecuten en primer plano como el de Login o el de Compartir en Redes Sociales.
 
-Los 4 primeros fragments están asociados a la Página Principal, mientres que los otros dos hacen referencia a la actividad que los utiliza.
+Los cuatro primeros fragments están asociados a la Página Principal, mientres que los otros dos hacen referencia a las actividades que los utilizan.
 
 Los servicios en segundo plano se activarán de forma automática al iniciar la actividad a la que pertenecen.
 
