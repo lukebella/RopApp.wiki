@@ -3,7 +3,7 @@
 ### _Género, edad, estatus socioeconómico_
 
 *  Hombre, Mujer, otros.
-* Intervalo de edad : 16-60 años
+* Intervalo de edad : 14-75 años
 * Estatus socioeconómico cualquiera.
 
 ### _¿Quiénes van a ser los potenciales clientes/usuarios?_
