@@ -7,14 +7,14 @@
 
 ### Home:
 * Widget temperatura único en el medio (actualizado).
-* En los dos botones poner un color más representativo (verde queda bien, rojo no tanto) y cambiar el texto por en iconos más significativos (mejor con iconos de pulgar hacia arriba y abajo).
+* En los dos botones poner un color más representativo (verde queda bien, rojo no tanto) y cambiar el texto por en iconos más significativos (mejor con iconos de pulgar hacia arriba y abajo) (actualizado).
 * Añadir sombras de elevación en la recomendación (actualizado).
 
 ### Perfil:
 * Modificación estructural del layout (actualizado).
-* Substituir los iconos por otros que se integren mejor.
-* Poner el buton de Sign Out rojo e implementar también un aviso antes de cerrar la sesión.
-* Modificación estructural de la página de configuraciones.
+* Substituir los iconos por otros que se integren mejor (actualizado).
+* Poner el buton de Sign Out rojo e implementar también un aviso antes de cerrar la sesión (actualizado).
+* Modificación estructural de la página de configuraciones (actualizado).
 
 ## ¿Cómo se asume que el usuario va a sostener el dispositivo cuando use la app?
 
