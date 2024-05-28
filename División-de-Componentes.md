@@ -57,3 +57,15 @@ Las actividades lanzan los fragments y los servicios asociados que se ejecuten e
 Los 4 primeros fragments están asociados a la Página Principal, mientres que los otros dos hacen referencia a la actividad que los utiliza.
 
 Los servicios en segundo plano se activarán de forma automática al iniciar la actividad a la que pertenecen.
+
+## Necesidades de tareas en segundo plano 
+
+En nuestra aplicación utilizamos las siguientes corrutinas:
+
+* Escritura y lectura de las fotos en el almacenamiento interno del teléfono
+* Recuperación de los datos y las fotos de las prendas creadas por cada usuario.
+* Recuperación de los datos y las fotos de los conjuntos creados por cada usuario.
+* Recuperación de los datos de tiempo y temperatura.
+* Creación del conjunto recomendado por la aplicación diariamente.
+* Recuperación de las fotos de los conjuntos creados por las recomendaciones.
+
