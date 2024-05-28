@@ -10,6 +10,9 @@ Esta característica es fundamental para el funcionamiento y la experiencia del 
 ### Almacenamiento en Objetos Prenda
 - Las imágenes capturadas se almacenan como objetos prenda dentro de armarios virtuales en la aplicación. Cada objeto prenda puede incluir detalles adicionales como el tipo de prenda, color, marca, y cualquier otra característica relevante que el usuario desee agregar.
 
+### Almacenamiento de avatares de usuario
+- Los usuarios pueden escoger una foto de perfil para personalizar su experiencia, y esta se guarda en su perfil de usuario en la base de datos de Firebase para mantener persistencia al volver a entrar con la misma cuenta de usuario. En el storage se guarda la imagen y en la base de datos en tiempo real se guarda el link a su imagen de usuario
+
 ### Creación y Gestión de Conjuntos
 - Los usuarios pueden combinar estas prendas almacenadas en diferentes conjuntos. La aplicación permite crear manualmente estos conjuntos, proporcionando una herramienta visual y práctica para planificar outfits.
 - Además de la creación manual, la aplicación ofrece opciones de edición de conjuntos existentes, permitiendo ajustar y perfeccionar las combinaciones de prendas según las preferencias y necesidades del usuario.
