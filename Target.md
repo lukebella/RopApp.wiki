@@ -2,7 +2,7 @@
 
 ### _Género, edad, estatus socioeconómico_
 
-*  Hombre, Mujer, otros.
+* Hombre, Mujer y otros géneros.
 * Intervalo de edad : 14-75 años
 * Estatus socioeconómico cualquiera.
 
