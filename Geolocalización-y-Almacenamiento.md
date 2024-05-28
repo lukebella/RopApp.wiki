@@ -12,6 +12,6 @@ Utilizamos dos tipos de almacenamiento:
 
 > Concretamente las guardamos en la carpeta de acceso exclusivo de nuestra app, desde el almacenamiento externo.
 
-* **En la nube**, lo utilizamos para guardar todos los datos de los usuarios, desde las cuentas de usuario hasta los conjuntos creados, incluyendo sus fotos asociadas. También se incluyen las fotos de los avatares de los usuarios, para poder crear una permanencia en caso de cambio del dispositivo.
+* **En la nube**, lo utilizamos para guardar todos los datos de los usuarios, desde las cuentas de usuario hasta los conjuntos creados, incluyendo sus fotos asociadas. También se incluyen las fotos de las prendas y de los avatares de los usuarios, para poder mantener la permanencia en caso de cambio del dispositivo.
 
 > En nuestro caso utilizamos Firebase, por su integración y facilidad de uso.
