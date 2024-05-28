@@ -3,7 +3,7 @@
 ### Añadir Prenda:
 * Botones de Categorías, Estilo y Detalles que cubran toda la fila (actualizado).
 * Cambio de iconos de los botones de Cámara y Galería (actualizado).
-* Mudar las selecciones de categorías, estilos y detalles en una manera más user-friendly.
+* Mudar las selecciones de categorías, estilos y detalles en una manera más user-friendly (actualizado).
 
 ### Home:
 * Widget temperatura único en el medio (actualizado).
