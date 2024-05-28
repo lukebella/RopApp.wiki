@@ -50,4 +50,4 @@ Los fragments serán los siguientes:
 
 Las actividades lanzan los fragments y los servicios asociados que se ejecuten en primer plano como el de Login o el de Compartir en Redes Sociales.
 
-Los servicios en segundo plano se activarán de forma automática al iniciar la aplicación.
+Los servicios en segundo plano se activarán de forma automática al iniciar la actividad a la que pertenecen.
